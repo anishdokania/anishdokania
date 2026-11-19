@@ -37,9 +37,9 @@
 | Project | What it is | Stack |
 |:--|:--|:--|
 | 🏆 **[Real-Time Sign Language Interpreter](https://devpost.com/software/sign_interpreter_app)** | Live ASL-to-text translator built in 24 hours. 92% accuracy at under 50 ms inference. **Best Overall App, RowdyHacks 2024.** | Python · React · YOLOv8 |
-| **[Options Swing-Trading Signal & Backtesting Engine](https://github.com/anishdokania/Personal-Sean)** | Daily signal pipeline over 5,100+ U.S. equities with an event-driven, point-in-time backtester. 850+ simulated trades evaluated. | Python · pandas · GitHub Actions |
-| **[Governed Multi-Agent Content Operator](https://github.com/anishdokania/Personal-xAI-Distributor-Manager-Operator)** | Scoring, drafting and posting agents behind two independent risk controls and a full audit trail. A human approves before anything goes out. | TypeScript · Next.js · Playwright |
-| **[Options Strategy Research Monorepo](https://github.com/anishdokania/my_gem)** | Hybrid WebSocket + REST recorder with full 0–7 DTE option-chain coverage, feeding a library of validated strategies. | Python · Alpaca · Docker |
+| **[Options Swing-Trading Signal & Backtesting Engine](https://github.com/anishdokania/options-signal-engine)** | Daily signal pipeline over 5,100+ U.S. equities with an event-driven, point-in-time backtester. 850+ simulated trades evaluated. | Python · pandas · GitHub Actions |
+| **[Governed Multi-Agent Content Operator](https://github.com/anishdokania/governed-agent-operator)** | Scoring, drafting and posting agents behind two independent risk controls and a full audit trail. A human approves before anything goes out. | TypeScript · Next.js · Playwright |
+| **[Options Strategy Research Monorepo](https://github.com/anishdokania/options-research-platform)** | Hybrid WebSocket + REST recorder with full 0–7 DTE option-chain coverage, feeding a library of validated strategies. | Python · Alpaca · Docker |
 | **[VWAP Reclaim Trading Engine](https://github.com/anishdokania/Engine)** | Backtesting and paper trading for a VWAP-reclaim options strategy, with a trade-journal viewer. | Python · FastAPI · Pydantic |
 | **[Starship Rapid Reuse RL](https://github.com/anishdokania/starship-rapid-reuse-rl)** | 6-DOF powered-landing sandbox comparing a PID baseline against PPO with curriculum training. | Python · Gymnasium · SB3 |
 
