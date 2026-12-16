@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Markets × Machine Learning × AI</b><br>
-  Ex-Allstate Data Science · NASA-funded researcher · 2× hackathon winner · I built my own AI-native trading stack
+  AI Engineer at Straive (client: PGIM) · Ex-Allstate Data Science · NASA-funded researcher · 2× hackathon winner · I built my own AI-native trading stack
 </p>
 
 <p align="center">
@@ -18,6 +18,7 @@
 
 | | |
 |:--|:--|
+| **5** | specialized agents in the multi-agent LLM system I architected for **PGIM** at Straive, graded across 40+ blind A/B builds |
 | **5M+** | policyholders covered by the churn model I took to **production at Allstate** (AUC 0.84) |
 | **1st of 87** | teams at **RowdyHacks 2024**, winning Best Overall App against 550+ participants |
 | **3rd of 56** | teams at **UH Ideathon 2024**, winning Best College Campus Solution |
@@ -30,7 +31,7 @@
 - **Quant research.** I turn discretionary options playbooks into testable rules, then build the data capture, point-in-time backtesters and risk rules needed to test them honestly. When a result is noise, I call it noise.
 - **Machine learning.** Ensemble models with calibrated probabilities, SHAP interpretability, computer vision and reinforcement learning.
 - **AI tooling.** Multi-agent systems with structured outputs, LLM-as-judge checks and guardrails that keep a human in the loop.
-- **Now.** Postgraduate in Sports Analytics at **Barça Innovation Hub (FC Barcelona)**.
+- **Now.** AI Engineer at **Straive**, building multi-agent LLM systems for **PGIM** (Prudential Financial's investment arm), plus a Postgraduate in Sports Analytics at **Barça Innovation Hub (FC Barcelona)**.
 
 ### 🚀 Featured work
 
@@ -45,6 +46,7 @@
 
 ### 💼 Experience
 
+- **AI Engineer, Straive (SPI Global USA), client PGIM** (Jul 2026 – present). Architected a 5-agent LLM system on the Claude Agent SDK (triage, planning, design, build, review) with structured outputs, least-privilege tools, MCP, human approval gates, Langfuse tracing and blind-graded evals. Ran 9 test tickets end to end for about $14.
 - **Data Science Intern, Allstate** (2024). Shipped a churn model to production, lifted customer-effort prediction precision by 12% and cut experimentation time by 40%.
 - **Gen AI Intern, Ambit Software** (2023). Built a generative-AI tool into client CRM platforms and automated reporting with the Power Platform.
 - **Undergraduate Researcher, USIP, University of Houston & NASA** (2022–2024). Ran the data pipeline for payload teams on two balloon missions.
@@ -69,7 +71,7 @@
   <img alt="Docker" src="https://img.shields.io/badge/Docker-0f1424?style=flat-square&logo=docker&logoColor=f2b248">
 </p>
 
-**Also:** SHAP · YOLOv8 · options pricing & Greeks · point-in-time backtesting · MCP · RAG · LLM-as-judge · Power Automate · Power BI
+**Also:** Claude Agent SDK · multi-agent orchestration · Langfuse · SHAP · YOLOv8 · options pricing & Greeks · point-in-time backtesting · MCP · RAG · LLM-as-judge · Power Automate · Power BI
 
 ---
 
